@@ -1,6 +1,23 @@
 {
- "actualizado": 1795843339,
+ "actualizado": 1795897338,
  "retas": [
+  {
+   "id": "1795879844893-9389",
+   "juego": "Super Street Fighter II X",
+   "p1": "gajumaru",
+   "p2": "keito-shiroP",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "JP",
+   "p2pais": "JP",
+   "p1pj": "Ryu",
+   "p2pj": "Zangief",
+   "ft": "FT5",
+   "dur": 611,
+   "yt": "MufyX4ZzvAY",
+   "corto": "pUqM7BHOXPA",
+   "subido": 1795897328
+  },
   {
    "id": "1795231962620-9562",
    "juego": "Super Street Fighter II X",
