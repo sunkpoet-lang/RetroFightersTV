@@ -1,6 +1,23 @@
 {
- "actualizado": 1795904538,
+ "actualizado": 1795906338,
  "retas": [
+  {
+   "id": "1795903287867-3561",
+   "juego": "Super Street Fighter II X",
+   "p1": "mr spy",
+   "p2": "FUCKB01",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "US",
+   "p2pais": "MX",
+   "p1pj": "M.Bison (Dictator)",
+   "p2pj": "Dee Jay",
+   "ft": "FT5",
+   "dur": 639,
+   "yt": "w_LL9NsiOs8",
+   "corto": "j9zt2JXrQJ0",
+   "subido": 1795906023
+  },
   {
    "id": "1795377129241-1009",
    "juego": "Street Fighter Alpha 2",
