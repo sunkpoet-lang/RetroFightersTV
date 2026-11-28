@@ -1,6 +1,40 @@
 {
- "actualizado": 1795902738,
+ "actualizado": 1795904538,
  "retas": [
+  {
+   "id": "1795377129241-1009",
+   "juego": "Street Fighter Alpha 2",
+   "p1": "Shadowonlive",
+   "p2": "SKYLO91",
+   "p1rango": "S",
+   "p2rango": "B",
+   "p1pais": "BR",
+   "p2pais": "BR",
+   "p1pj": "Zangief",
+   "p2pj": "Dan",
+   "ft": "FT10",
+   "dur": 931,
+   "yt": "miC_-FOqsKI",
+   "corto": "VUjUuj8SrzA",
+   "subido": 1795904115
+  },
+  {
+   "id": "1795896613616-4917",
+   "juego": "The King of Fighters '95",
+   "p1": "Fieroxxx_Esp",
+   "p2": "SHOW_MAN95",
+   "p1rango": "C",
+   "p2rango": "B",
+   "p1pais": "ES",
+   "p2pais": "PK",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT3",
+   "dur": 580,
+   "yt": "Nzw7Faxduoo",
+   "corto": "zHB5mTw5aSk",
+   "subido": 1795904073
+  },
   {
    "id": "1795895576925-7792",
    "juego": "The King of Fighters '95",
