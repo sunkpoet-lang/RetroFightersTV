@@ -1,6 +1,23 @@
 {
- "actualizado": 1795988238,
+ "actualizado": 1795990040,
  "retas": [
+  {
+   "id": "1795904341788-6473",
+   "juego": "The King of Fighters 2002",
+   "p1": "L.T.G",
+   "p2": "DULLEY.",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "BR",
+   "p2pais": "BR",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 993,
+   "yt": "azjdBiXcQ2g",
+   "corto": "I-1reRuL73Y",
+   "subido": 1795989310
+  },
   {
    "id": "1795975565976-5641",
    "juego": "Super Street Fighter II X",
