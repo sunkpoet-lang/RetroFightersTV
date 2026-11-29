@@ -1,6 +1,23 @@
 {
- "actualizado": 1795982838,
+ "actualizado": 1795984638,
  "retas": [
+  {
+   "id": "1795977070233-6325",
+   "juego": "Super Street Fighter II X",
+   "p1": "DarkClaw X",
+   "p2": "djfrijoles",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "PE",
+   "p2pais": "MX",
+   "p1pj": "Vega (Claw)",
+   "p2pj": "T.Hawk",
+   "ft": "FT5",
+   "dur": 589,
+   "yt": "0-AKL8Oy1NA",
+   "corto": "D4tmPC1yGfA",
+   "subido": 1795984080
+  },
   {
    "id": "1795966544881-9252",
    "juego": "The King of Fighters '95",
