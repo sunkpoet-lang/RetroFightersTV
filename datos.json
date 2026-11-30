@@ -1,6 +1,23 @@
 {
- "actualizado": 1796077340,
+ "actualizado": 1796078238,
  "retas": [
+  {
+   "id": "1796066992329-1818",
+   "juego": "Super Street Fighter II X",
+   "p1": ".Mr-K.",
+   "p2": "DarkClaw X",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "AR",
+   "p2pais": "PE",
+   "p1pj": "Vega (Claw)",
+   "p2pj": "Vega (Claw)",
+   "ft": "FT5",
+   "dur": 764,
+   "yt": "NIeg-Oz0plo",
+   "corto": "lQCUffH888A",
+   "subido": 1796077834
+  },
   {
    "id": "1796067574944-1345",
    "juego": "Street Fighter III: 3rd Strike",
