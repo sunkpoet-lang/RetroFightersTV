@@ -1,6 +1,40 @@
 {
- "actualizado": 1795990941,
+ "actualizado": 1796071939,
  "retas": [
+  {
+   "id": "1796066158722-7889",
+   "juego": "Super Street Fighter II X",
+   "p1": "Oggok",
+   "p2": "EVD",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "FR",
+   "p2pais": "FR",
+   "p1pj": "M.Bison (Dictator)",
+   "p2pj": "Ken",
+   "ft": "FT5",
+   "dur": 467,
+   "yt": "BhrhsAYGFyk",
+   "corto": "GrpVHDUsoZY",
+   "subido": 1796071433
+  },
+  {
+   "id": "1795558752480-6119",
+   "juego": "Super Street Fighter II X",
+   "p1": "H-Zero",
+   "p2": "KELA420",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "MX",
+   "p2pais": "MX",
+   "p1pj": "Sagat",
+   "p2pj": "Ryu",
+   "ft": "FT5",
+   "dur": 893,
+   "yt": "orfqRW4pUwU",
+   "corto": "FpTQIMPSX_4",
+   "subido": 1796071384
+  },
   {
    "id": "1795811714587-5446",
    "juego": "Marvel vs. Capcom 2",
