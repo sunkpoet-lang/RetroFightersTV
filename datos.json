@@ -1,6 +1,40 @@
 {
- "actualizado": 1796235742,
+ "actualizado": 1796242039,
  "retas": [
+  {
+   "id": "1790427050484-4637",
+   "juego": "The King of Fighters 2002",
+   "p1": "Haza02",
+   "p2": "XAN2",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "KR",
+   "p2pais": "KR",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 999,
+   "yt": "n0v84lZvIF0",
+   "corto": "8Mj_xlX1UTg",
+   "subido": 1796241668
+  },
+  {
+   "id": "1795837214437-3649",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "androide888",
+   "p2": "Nostrax",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "CL",
+   "p2pais": "AR",
+   "p1pj": "Blanka",
+   "p2pj": "Balrog (Boxer)",
+   "ft": "FT5",
+   "dur": 491,
+   "yt": "dUuRBna1yeQ",
+   "corto": "P-Cfsq8_W0c",
+   "subido": 1796241592
+  },
   {
    "id": "1795809126062-3235",
    "juego": "Street Fighter II Champion Edition",
