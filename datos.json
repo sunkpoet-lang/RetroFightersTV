@@ -1,6 +1,23 @@
 {
- "actualizado": 1796326638,
+ "actualizado": 1796332939,
  "retas": [
+  {
+   "id": "1796152154520-9660",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "benassi",
+   "p2": "BachataHero",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "TR",
+   "p2pais": "TR",
+   "p1pj": "Sagat",
+   "p2pj": "Guile",
+   "ft": "FT5",
+   "dur": 1179,
+   "yt": "yTVJZOxYMKw",
+   "corto": "aVRFpm_crOs",
+   "subido": 1796332435
+  },
   {
    "id": "1794755473487-8280",
    "juego": "Super Street Fighter II X",
