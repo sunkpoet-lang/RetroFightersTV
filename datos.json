@@ -1,6 +1,23 @@
 {
- "actualizado": 1796341941,
+ "actualizado": 1796342839,
  "retas": [
+  {
+   "id": "1795672668866-8272",
+   "juego": "Marvel vs. Capcom 2",
+   "p1": "I.G.A.",
+   "p2": "DK-Express",
+   "p1rango": "C",
+   "p2rango": "B",
+   "p1pais": "MX",
+   "p2pais": "US",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 844,
+   "yt": "kimymIlwdok",
+   "corto": "hmtMJVGveHg",
+   "subido": 1796342001
+  },
   {
    "id": "1796173782080-5598",
    "juego": "Street Fighter III: 3rd Strike",
