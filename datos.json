@@ -1,6 +1,40 @@
 {
- "actualizado": 1796342839,
+ "actualizado": 1796421139,
  "retas": [
+  {
+   "id": "1752186963410-1296",
+   "juego": "Super Street Fighter II X",
+   "p1": "MegamanX-8",
+   "p2": "hassasin10",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "US",
+   "p2pais": "MX",
+   "p1pj": "Zangief",
+   "p2pj": "Cammy",
+   "ft": "FT5",
+   "dur": 753,
+   "yt": "_OahbmIwx-U",
+   "corto": "n-znsnDNOeE",
+   "subido": 1796420496
+  },
+  {
+   "id": "1795753875985-6929",
+   "juego": "Super Street Fighter II X",
+   "p1": "hassasin10",
+   "p2": "Corner Trapper",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "MX",
+   "p2pais": "US",
+   "p1pj": "Cammy",
+   "p2pj": "Balrog (Boxer)",
+   "ft": "FT5",
+   "dur": 869,
+   "yt": "o9W0U3FN8Qw",
+   "corto": "nZNr_Z7QGME",
+   "subido": 1796420434
+  },
   {
    "id": "1795672668866-8272",
    "juego": "Marvel vs. Capcom 2",
