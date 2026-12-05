@@ -1,6 +1,23 @@
 {
- "actualizado": 1796494038,
+ "actualizado": 1796495838,
  "retas": [
+  {
+   "id": "1796128236053-6288",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "skyfish",
+   "p2": "Earth_Hu",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "JP",
+   "p2pais": "JP",
+   "p1pj": "Twelve",
+   "p2pj": "Hugo",
+   "ft": "FT5",
+   "dur": 791,
+   "yt": "GNhjp2kliqY",
+   "corto": "YJOC8UotHHM",
+   "subido": 1796495568
+  },
   {
    "id": "1794225636819-9177",
    "juego": "Street Fighter III: 3rd Strike",
