@@ -1,6 +1,23 @@
 {
- "actualizado": 1796495838,
+ "actualizado": 1796497638,
  "retas": [
+  {
+   "id": "1796250240171-1103",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "El Cacique",
+   "p2": "B_Bagel",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "ES",
+   "p2pais": "GB",
+   "p1pj": "Ryu",
+   "p2pj": "Ken",
+   "ft": "FT3",
+   "dur": 604,
+   "yt": "wlRFQS1Yj7w",
+   "corto": "9HGEmg8SkeQ",
+   "subido": 1796497079
+  },
   {
    "id": "1796128236053-6288",
    "juego": "Street Fighter III: 3rd Strike",
