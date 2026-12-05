@@ -1,6 +1,23 @@
 {
- "actualizado": 1796492238,
+ "actualizado": 1796494038,
  "retas": [
+  {
+   "id": "1794225636819-9177",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "Supple",
+   "p2": "gureepufu",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "JP",
+   "p2pais": "JP",
+   "p1pj": "Elena",
+   "p2pj": "Ibuki",
+   "ft": "FT5",
+   "dur": 744,
+   "yt": "NdzKZR9ABlo",
+   "corto": "mltCCuSAIjM",
+   "subido": 1796493728
+  },
   {
    "id": "1796458937779-6347",
    "juego": "Street Fighter II Champion Edition",
