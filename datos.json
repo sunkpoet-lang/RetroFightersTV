@@ -1,6 +1,23 @@
 {
- "actualizado": 1796536338,
+ "actualizado": 1796574139,
  "retas": [
+  {
+   "id": "1606239776814-5974",
+   "juego": "Super Street Fighter II X",
+   "p1": "bazouka",
+   "p2": "GolcarJack",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "FR",
+   "p2pais": "GB",
+   "p1pj": "Balrog (Boxer)",
+   "p2pj": "Guile",
+   "ft": "FT5",
+   "dur": 721,
+   "yt": "xVjzBsCzMfg",
+   "corto": "kzMtBgJBxaI",
+   "subido": 1796573982
+  },
   {
    "id": "1796235356307-8791",
    "juego": "Street Fighter II Champion Edition",
