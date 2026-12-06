@@ -1,6 +1,23 @@
 {
- "actualizado": 1796580438,
+ "actualizado": 1796583139,
  "retas": [
+  {
+   "id": "1673732811298-3804",
+   "juego": "Super Street Fighter II X",
+   "p1": "bazouka",
+   "p2": "Balcork",
+   "p1rango": "S",
+   "p2rango": "A",
+   "p1pais": "FR",
+   "p2pais": "FR",
+   "p1pj": "Balrog (Boxer)",
+   "p2pj": "Fei Long",
+   "ft": "FT10",
+   "dur": 1185,
+   "yt": "L3ZIurpoCEs",
+   "corto": "MSpWrHGSXHA",
+   "subido": 1796582513
+  },
   {
    "id": "1661885942524-4403",
    "juego": "Super Street Fighter II X",
