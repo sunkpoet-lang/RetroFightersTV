@@ -1,6 +1,23 @@
 {
- "actualizado": 1796574139,
+ "actualizado": 1796576838,
  "retas": [
+  {
+   "id": "1663873408368-3232",
+   "juego": "Super Street Fighter II X",
+   "p1": "kazel",
+   "p2": "Zagi",
+   "p1rango": "S",
+   "p2rango": "A",
+   "p1pais": "FR",
+   "p2pais": "FR",
+   "p1pj": "T.Hawk",
+   "p2pj": "Chun Li",
+   "ft": "FT10",
+   "dur": 956,
+   "yt": "PfB8Bmdgrwo",
+   "corto": "vQtCS04HdAM",
+   "subido": 1796576608
+  },
   {
    "id": "1606239776814-5974",
    "juego": "Super Street Fighter II X",
