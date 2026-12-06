@@ -1,6 +1,23 @@
 {
- "actualizado": 1796593038,
+ "actualizado": 1796595739,
  "retas": [
+  {
+   "id": "1796424024182-8860",
+   "juego": "The King of Fighters '98",
+   "p1": "MORGANGTZ",
+   "p2": "[TSK]-Balam",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "CO",
+   "p2pais": "MX",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 705,
+   "yt": "YeTBFwUWYPI",
+   "corto": "kSmxoATJ7J4",
+   "subido": 1796595187
+  },
   {
    "id": "1722206498111-5429",
    "juego": "Street Fighter III: 3rd Strike",
