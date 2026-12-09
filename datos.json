@@ -1,6 +1,23 @@
 {
- "actualizado": 1796845943,
+ "actualizado": 1796850439,
  "retas": [
+  {
+   "id": "1796271431257-5812",
+   "juego": "The King of Fighters '98",
+   "p1": "chia_kusanagy",
+   "p2": "Amane",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "CO",
+   "p2pais": "AR",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 1071,
+   "yt": "4GZqWNbiusE",
+   "corto": "XLeYzVEPGPI",
+   "subido": 1796850271
+  },
   {
    "id": "1792688640746-1473",
    "juego": "Super Street Fighter II X",
