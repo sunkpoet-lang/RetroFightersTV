@@ -1,6 +1,40 @@
 {
- "actualizado": 1796686645,
+ "actualizado": 1796845943,
  "retas": [
+  {
+   "id": "1792688640746-1473",
+   "juego": "Super Street Fighter II X",
+   "p1": "Asunaro",
+   "p2": "GolcarJack",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "FR",
+   "p2pais": "GB",
+   "p1pj": "Blanka",
+   "p2pj": "Guile",
+   "ft": "FT5",
+   "dur": 612,
+   "yt": "sxoo747r3ws",
+   "corto": "k-v49MoMRJk",
+   "subido": 1796845464
+  },
+  {
+   "id": "1795893530460-7804",
+   "juego": "Super Street Fighter II X",
+   "p1": "DojaCat",
+   "p2": "Zagi",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "GB",
+   "p2pais": "FR",
+   "p1pj": "Ryu",
+   "p2pj": "Chun Li",
+   "ft": "FT5",
+   "dur": 725,
+   "yt": "9rlHIGs34MI",
+   "corto": "Tj5iwmX-w4g",
+   "subido": 1796845463
+  },
   {
    "id": "1794511566751-1993",
    "juego": "Super Street Fighter II X",
