@@ -1,6 +1,40 @@
 {
- "actualizado": 1796863038,
+ "actualizado": 1796871139,
  "retas": [
+  {
+   "id": "1796566599505-2868",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "The_Norwegian",
+   "p2": "PauloBianquini",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "BR",
+   "p2pais": "BR",
+   "p1pj": "Dhalsim",
+   "p2pj": "M.Bison (Dictator)",
+   "ft": "FT5",
+   "dur": 469,
+   "yt": "EQh6EQzRyY8",
+   "corto": "IBkv1F_RYvM",
+   "subido": 1796871116
+  },
+  {
+   "id": "1796764261930-2550",
+   "juego": "The King of Fighters '97",
+   "p1": "Chato Choi",
+   "p2": "documentt",
+   "p1rango": "B",
+   "p2rango": "A",
+   "p1pais": "BR",
+   "p2pais": "CA",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 1747,
+   "yt": "updST7M7aoU",
+   "corto": "q0zrvjzKu6U",
+   "subido": 1796871100
+  },
   {
    "id": "1796585037563-4346",
    "juego": "Street Fighter II Champion Edition",
