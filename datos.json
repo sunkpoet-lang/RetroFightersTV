@@ -1,6 +1,23 @@
 {
- "actualizado": 1796872938,
+ "actualizado": 1796925139,
  "retas": [
+  {
+   "id": "1796735351943-2630",
+   "juego": "Super Street Fighter II X",
+   "p1": "MegamanX-8",
+   "p2": "yellow punch",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "US",
+   "p2pais": "JP",
+   "p1pj": "Zangief",
+   "p2pj": "Chun Li",
+   "ft": "FT5",
+   "dur": 691,
+   "yt": "q6DB4yP6Frw",
+   "corto": "9T602-mIMXg",
+   "subido": 1796924340
+  },
   {
    "id": "1796760129719-7985",
    "juego": "Street Fighter II Champion Edition",
