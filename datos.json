@@ -1,6 +1,40 @@
 {
- "actualizado": 1797025043,
+ "actualizado": 1797030438,
  "retas": [
+  {
+   "id": "1796567914971-3902",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "Ale.1980",
+   "p2": "Di360",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "AR",
+   "p2pais": "AR",
+   "p1pj": "Dhalsim",
+   "p2pj": "Zangief",
+   "ft": "FT5",
+   "dur": 1054,
+   "yt": "nCco_qqolkQ",
+   "corto": "bOLpkU3Oo0M",
+   "subido": 1797029729
+  },
+  {
+   "id": "1796970247641-6004",
+   "juego": "Super Street Fighter II X",
+   "p1": "_yito2k_",
+   "p2": "ricoffe",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "MX",
+   "p2pais": "MX",
+   "p1pj": "M.Bison (Dictator)",
+   "p2pj": "Balrog (Boxer)",
+   "ft": "FT5",
+   "dur": 595,
+   "yt": "j8dUs_BIPec",
+   "corto": "4P-y_pTki0Q",
+   "subido": 1797029654
+  },
   {
    "id": "1796774447201-7411",
    "juego": "The King of Fighters '98",
