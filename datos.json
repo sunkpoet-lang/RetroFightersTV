@@ -1,6 +1,23 @@
 {
- "actualizado": 1796944038,
+ "actualizado": 1796950341,
  "retas": [
+  {
+   "id": "1796763241945-9703",
+   "juego": "Super Street Fighter II X",
+   "p1": "Oggok",
+   "p2": "Casa_2x",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "FR",
+   "p2pais": "MA",
+   "p1pj": "M.Bison (Dictator)",
+   "p2pj": "E.Honda",
+   "ft": "FT5",
+   "dur": 877,
+   "yt": "E7KuQnZZ5PA",
+   "corto": "ZyqzyweyFtk",
+   "subido": 1796949631
+  },
   {
    "id": "1634872105186-9597",
    "juego": "Street Fighter II Champion Edition",
