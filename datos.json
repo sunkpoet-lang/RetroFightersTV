@@ -1,6 +1,23 @@
 {
- "actualizado": 1797016039,
+ "actualizado": 1797016938,
  "retas": [
+  {
+   "id": "1796948717952-3280",
+   "juego": "The King of Fighters '98",
+   "p1": "MORGANGTZ",
+   "p2": "PT|Bart",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "CO",
+   "p2pais": "MX",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 1190,
+   "yt": "5NA7iRyoKHo",
+   "corto": "GH0LlyYDlgg",
+   "subido": 1797016318
+  },
   {
    "id": "1796698177433-9370",
    "juego": "Super Street Fighter II X",
