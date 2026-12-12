@@ -1,6 +1,40 @@
 {
- "actualizado": 1797040339,
+ "actualizado": 1797043939,
  "retas": [
+  {
+   "id": "1796692249483-4819",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "12oser",
+   "p2": "Foolish Genius",
+   "p1rango": "S",
+   "p2rango": "A",
+   "p1pais": "US",
+   "p2pais": "US",
+   "p1pj": "Dudley",
+   "p2pj": "Makoto",
+   "ft": "FT3",
+   "dur": 436,
+   "yt": "yWOTOQtEtS8",
+   "corto": "gLfih9ID_J0",
+   "subido": 1797043756
+  },
+  {
+   "id": "1796489779024-3354",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "SM_Hakase",
+   "p2": "BigGameJames",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "MX",
+   "p2pais": "US",
+   "p1pj": "Ken",
+   "p2pj": "Ken",
+   "ft": "FT5",
+   "dur": 760,
+   "yt": "FO1jwOS4Mwg",
+   "corto": "Bf_5C0V1FlI",
+   "subido": 1797043723
+  },
   {
    "id": "1796769288202-2668",
    "juego": "Street Fighter III: 3rd Strike",
