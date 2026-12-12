@@ -1,6 +1,23 @@
 {
- "actualizado": 1797113239,
+ "actualizado": 1797116838,
  "retas": [
+  {
+   "id": "1795684561673-7908",
+   "juego": "The King of Fighters '95",
+   "p1": "jump up",
+   "p2": "Sex demon",
+   "p1rango": "C",
+   "p2rango": "B",
+   "p1pais": "KR",
+   "p2pais": "CN",
+   "p1pj": "",
+   "p2pj": "",
+   "ft": "FT5",
+   "dur": 1333,
+   "yt": "eOVTKnFjcSM",
+   "corto": "5rR6A6YwY3M",
+   "subido": 1797116261
+  },
   {
    "id": "1796932449962-1528",
    "juego": "Street Fighter III: 3rd Strike",
