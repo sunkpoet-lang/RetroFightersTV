@@ -1,6 +1,40 @@
 {
- "actualizado": 1797109639,
+ "actualizado": 1797113239,
  "retas": [
+  {
+   "id": "1796932449962-1528",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "B_Bagel",
+   "p2": "Otana",
+   "p1rango": "A",
+   "p2rango": "S",
+   "p1pais": "GB",
+   "p2pais": "FR",
+   "p1pj": "Ken",
+   "p2pj": "Ken",
+   "ft": "FT5",
+   "dur": 1009,
+   "yt": "c95dwyxC7SM",
+   "corto": "bpfuIno5HIk",
+   "subido": 1797112795
+  },
+  {
+   "id": "1797086847976-1555",
+   "juego": "Super Street Fighter II X",
+   "p1": "DJ-SYLENTH :)",
+   "p2": "EVD",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "GB",
+   "p2pais": "FR",
+   "p1pj": "Dhalsim",
+   "p2pj": "Cammy",
+   "ft": "FT5",
+   "dur": 766,
+   "yt": "UVrhS9L0wL0",
+   "corto": "A7LT-Cl1wmQ",
+   "subido": 1797112794
+  },
   {
    "id": "1796991831976-8001",
    "juego": "Street Fighter III: 3rd Strike",
