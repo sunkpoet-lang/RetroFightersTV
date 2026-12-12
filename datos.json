@@ -1,6 +1,40 @@
 {
- "actualizado": 1797105138,
+ "actualizado": 1797109639,
  "retas": [
+  {
+   "id": "1796991831976-8001",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "Emri",
+   "p2": "Otana",
+   "p1rango": "A",
+   "p2rango": "S",
+   "p1pais": "TR",
+   "p2pais": "FR",
+   "p1pj": "Dudley",
+   "p2pj": "Urien",
+   "ft": "FT5",
+   "dur": 547,
+   "yt": "q7mK4Kjvl1k",
+   "corto": "vH2rtCLqsFU",
+   "subido": 1797109117
+  },
+  {
+   "id": "1796704730325-4643",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "TF/Macrobiwan",
+   "p2": "omare123",
+   "p1rango": "B",
+   "p2rango": "B",
+   "p1pais": "MX",
+   "p2pais": "MX",
+   "p1pj": "M.Bison (Dictator)",
+   "p2pj": "Ken",
+   "ft": "FT5",
+   "dur": 1226,
+   "yt": "pxtD_3s7H5U",
+   "corto": "lW4xM7iGiKg",
+   "subido": 1797109076
+  },
   {
    "id": "1796655324252-1242",
    "juego": "Street Fighter II Champion Edition",
