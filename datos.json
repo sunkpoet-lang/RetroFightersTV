@@ -1,6 +1,23 @@
 {
- "actualizado": 1797033138,
+ "actualizado": 1797040339,
  "retas": [
+  {
+   "id": "1796769288202-2668",
+   "juego": "Street Fighter III: 3rd Strike",
+   "p1": "The Riddler",
+   "p2": "grimace_smoking_weed",
+   "p1rango": "S",
+   "p2rango": "A",
+   "p1pais": "BR",
+   "p2pais": "BR",
+   "p1pj": "Makoto",
+   "p2pj": "Dudley",
+   "ft": "FT10",
+   "dur": 1227,
+   "yt": "ht0K3mUl5_I",
+   "corto": "9obBGbzjaRE",
+   "subido": 1797039760
+  },
   {
    "id": "1796752363245-7389",
    "juego": "Street Fighter II Champion Edition",
