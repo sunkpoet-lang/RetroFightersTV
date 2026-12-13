@@ -1,6 +1,23 @@
 {
- "actualizado": 1797203238,
+ "actualizado": 1797204138,
  "retas": [
+  {
+   "id": "1795109468403-8366",
+   "juego": "Street Fighter II Champion Edition",
+   "p1": "MiBSF2CE-TV",
+   "p2": "Bianquini M . Bison",
+   "p1rango": "S",
+   "p2rango": "A",
+   "p1pais": "BR",
+   "p2pais": "BR",
+   "p1pj": "Guile",
+   "p2pj": "M.Bison (Dictator)",
+   "ft": "FT5",
+   "dur": 540,
+   "yt": "ABsTjSHXakE",
+   "corto": "Y1vPn_jWOlE",
+   "subido": 1797203940
+  },
   {
    "id": "1797020487877-7904",
    "juego": "The King of Fighters '98",
