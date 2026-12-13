@@ -1,6 +1,23 @@
 {
- "actualizado": 1797116838,
+ "actualizado": 1797182539,
  "retas": [
+  {
+   "id": "1754601808398-2031",
+   "juego": "Super Street Fighter II X",
+   "p1": "Lee4eva",
+   "p2": "MegamanX-8",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "GB",
+   "p2pais": "US",
+   "p1pj": "Ryu",
+   "p2pj": "Zangief",
+   "ft": "FT5",
+   "dur": 728,
+   "yt": "6E_qw5DSaPU",
+   "corto": "5SXt7IZBf0A",
+   "subido": 1797181905
+  },
   {
    "id": "1795684561673-7908",
    "juego": "The King of Fighters '95",
