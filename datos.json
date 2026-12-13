@@ -1,6 +1,23 @@
 {
- "actualizado": 1797182539,
+ "actualizado": 1797185239,
  "retas": [
+  {
+   "id": "1797045995401-1506",
+   "juego": "Super Street Fighter II X",
+   "p1": "training12",
+   "p2": "DojaCat",
+   "p1rango": "A",
+   "p2rango": "A",
+   "p1pais": "BE",
+   "p2pais": "GB",
+   "p1pj": "Ken",
+   "p2pj": "Ryu",
+   "ft": "FT5",
+   "dur": 1014,
+   "yt": "mr8ShivfvR0",
+   "corto": "i_0fgA3r-fg",
+   "subido": 1797184533
+  },
   {
    "id": "1754601808398-2031",
    "juego": "Super Street Fighter II X",
