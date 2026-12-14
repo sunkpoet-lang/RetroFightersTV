@@ -1,6 +1,23 @@
 {
- "actualizado": 1797205938,
+ "actualizado": 1797283339,
  "retas": [
+  {
+   "id": "1796951250414-5942",
+   "juego": "Super Street Fighter II X",
+   "p1": "H-Zero",
+   "p2": "scuzbucket",
+   "p1rango": "A",
+   "p2rango": "B",
+   "p1pais": "MX",
+   "p2pais": "US",
+   "p1pj": "Sagat",
+   "p2pj": "Chun Li",
+   "ft": "FT5",
+   "dur": 1079,
+   "yt": "f-fBvEp1N5c",
+   "corto": "UnEsUX6W3CE",
+   "subido": 1797282767
+  },
   {
    "id": "1796604346841-3858",
    "juego": "Street Fighter II Champion Edition",
